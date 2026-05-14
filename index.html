@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Навигация по технологиям</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      min-height: 100vh;
+      padding: 48px 24px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    /* NAVIGATION */
+
+    .nav {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      background: white;
+      border-left: 4px solid transparent;
+
+      padding: 22px;
+      border-radius: 16px;
+
+      text-decoration: none;
+      color: inherit;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+      transition: 0.25s;
+    }
+
+    .card:hover {
+      transform: translateX(6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #94a3b8;
+      font-weight: bold;
+    }
+
+    .arrow {
+      font-size: 24px;
+      color: #cbd5e1;
+      transition: 0.2s;
+    }
+
+    .card:hover .arrow {
+      color: #475569;
+    }
+
+    /* HOVER COLORS */
+
+    .indigo:hover {
+      border-color: #6366f1;
+    }
+
+    .cyan:hover {
+      border-color: #22d3ee;
+    }
+
+    .slate:hover {
+      border-color: #1e293b;
+    }
+
+    .red:hover {
+      border-color: #ef4444;
+    }
+
+    .gray:hover {
+      border-color: #64748b;
+    }
+
+    .green:hover {
+      border-color: #10b981;
+    }
+
+    /* COMPANY BLOCK */
+
+    .info-box {
+      margin-top: 48px;
+
+      background: #0f172a;
+      color: white;
+
+      border-radius: 24px;
+
+      padding: 24px;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .info-box .label {
+      color: #94a3b8;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .info-box .text {
+      font-size: 14px;
+    }
+
+    .right {
+      text-align: right;
+    }
+
+    /* CONTACT BUTTON */
+
+    footer {
+      margin-top: 32px;
+    }
+
+    .contact-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      width: 100%;
+
+      background: white;
+      border: 2px solid #0f172a;
+
+      padding: 18px;
+
+      border-radius: 16px;
+
+      font-weight: bold;
+      text-decoration: none;
+      color: #0f172a;
+
+      transition: 0.25s;
+    }
+
+    .contact-btn:hover {
+      background: #0f172a;
+      color: white;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+      .info-box {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+      }
+
+      .right {
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 26px;
+      }
+
+      .card h2 {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <header>
+      <h1>Навигация по технологиям</h1>
+
+      <p>Минимализм и функциональность</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav class="nav">
+
+      <a href="/icgroupHTML3/materials/technologies/AI" class="card indigo">
+        <div>
+          <h2>Искусственный Интеллект</h2>
+          <p>AI Technologies</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+      <a href="/icgroupHTML3/materials/technologies/HolographicTechnology" class="card cyan">
+        <div>
+          <h2>Голографические технологии</h2>
+          <p>Future Visuals</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+      <a href="/icgroupHTML3/materials/technologies/TableOfProgrammingLanguages" class="card slate">
+        <div>
+          <h2>Таблица языков программирования</h2>
+          <p>Dev Stack</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+      <a href="/icgroupHTML3/materials/technologies/WhatIs1C" class="card red">
+        <div>
+          <h2>Что такое 1С</h2>
+          <p>Enterprise Platform</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+      <a href="/icgroupHTML3/materials/technologies/Admin1C" class="card gray">
+        <div>
+          <h2>Администратор 1С</h2>
+          <p>System Management</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+      <a 
+        href="https://docs.google.com/document/d/1D2loCNzYIRrWcjhX0OuZD3ZTQmXQuYF7/edit?usp=drive_link&ouid=113250310194764768723&rtpof=true&sd=true"
+        target="_blank"
+        class="card green"
+      >
+        <div>
+          <h2>Общие рекомендации по развитию и обновлению сайта</h2>
+          <p>Website Improvements</p>
+        </div>
+
+        <span class="arrow">→</span>
+      </a>
+
+    </nav>
+
+    <!-- COMPANY INFO -->
+
+    <div class="info-box">
+
+      <div>
+        <div class="label">Опыт с 1997 года</div>
+
+        <div class="text">
+          200+ проектов в Азербайджане
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="label">Поддержка</div>
+
+        <div class="text">
+          54 сертификата 1С
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <footer>
+      <a href="tel:+9940555050537" class="contact-btn">
+        Связаться: +994 055 505 05 37
+      </a>
+    </footer>
+
+  </div>
+
+</body>
+</html>
+
